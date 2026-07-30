@@ -1,24 +1,53 @@
-# CNN with Sigmoid from Scratch
+# 🧠 CNN with Sigmoid from Scratch
 
-A Convolutional Neural Network (CNN) implemented from scratch using Python and NumPy for handwritten digit classification.
+A **Convolutional Neural Network (CNN)** implemented completely from scratch using **Python** and **NumPy**, without TensorFlow, PyTorch, or Keras.
 
-The project demonstrates the core internal operations of a CNN without using deep-learning frameworks such as TensorFlow or PyTorch. It includes convolution, Sigmoid activation, max pooling, flattening, a dense layer, loss calculation, and backpropagation.
+This project demonstrates the complete CNN workflow for handwritten digit recognition, including convolution, sigmoid activation, max pooling, flattening, dense layers, softmax classification, training, evaluation, and inference benchmarking.
+
+## 🚀 Highlights
+
+- 🎯 Test Accuracy: **95.28%**
+- ⚡ Throughput: **2304 images/sec**
+- 🧠 Pure NumPy Implementation
+- 📊 Dataset: **scikit-learn Digits (8×8)**
+- 💾 Trained model included
+
+## 📸 Application Preview
+
+### Main Menu
+
+![Main Menu](screenshots/main-menu.png)
+
+### Live Prediction
+
+| Input Image | Prediction Output |
+|-------------|-------------------|
+| ![Prediction Image](screenshots/prediction-image.png) | ![Prediction Output](screenshots/prediction-output.png) |
+
+### Model Accuracy
+
+![Model Accuracy](screenshots/accuracy.png)
+
+### Performance Benchmark
+
+![Benchmark](screenshots/benchmark.png)
 
 ## Features
 
-- CNN implemented from scratch using NumPy
-- Learnable convolution filters
-- Sigmoid activation function
-- Max pooling
-- Flattening
-- Fully connected dense layer
-- Softmax classification
-- Cross-entropy loss
-- Backpropagation
-- Model training and evaluation
-- Trained model save and load
-- Inference performance benchmarking
-- NumPy-based forward-pass optimization
+- 🧠 CNN implemented completely from scratch using NumPy
+- 🔍 Learnable convolution filters
+- 📈 Sigmoid activation function
+- 📦 Max pooling layer
+- 🔄 Flatten layer
+- 🔗 Fully connected dense layer
+- 🎯 Softmax classifier
+- 📉 Cross-entropy loss
+- 🔄 Backpropagation
+- 🎓 Model training and evaluation
+- 💾 Trained model save & load
+- ⚡ Inference performance benchmarking
+- 🚀 Optimized forward-pass implementation
+
 
 ## Model Architecture
 
@@ -50,18 +79,26 @@ The dataset is split into:
 A stratified split with a fixed random state is used for reproducibility.
 
 ## Results
+The advanced CNN model was trained for **20 epochs** and achieved the following performance:
 
-The advanced CNN was trained for 20 epochs.
+| Metric | Value |
+|--------|-------:|
+| Training Accuracy | **95.69%** |
+| Test Accuracy | **95.28%** |
+| Test Images | **360** |
 
-- Training Accuracy: 95.69%
-- Test Accuracy: 95.28%
-- Test Images: 360
-
-The saved model was loaded separately and reproduced the same 95.28% test accuracy.
+The trained model was saved and later loaded successfully, reproducing the same **95.28%** test accuracy.
 
 ## Performance Benchmark
 
-The trained CNN was benchmarked on 1,000 input images.
+The trained model was benchmarked using **1,000 handwritten digit images**.
+
+| Metric | Value |
+|--------|-------:|
+| Images Tested | **1000** |
+| Total Processing Time | **0.4340 sec** |
+| Average Latency | **0.4340 ms/image** |
+| Throughput | **2304.20 images/sec** |
 
 ### Before Forward-Pass Optimization
 
@@ -104,13 +141,31 @@ CNN-Sigmoid-From-Scratch/
 
 ## Installation
 
-Clone the repository and enter the project directory.
+## 🛠️ Installation
 
-Create and activate a Python virtual environment.
+Clone the repository:
 
-Install the required dependencies:
+```bash
+git clone https://github.com/KAUSTAV-GH/CNN-Sigmoid-From-Scratch.git
+```
 
+Move into the project directory:
+
+```bash
+cd CNN-Sigmoid-From-Scratch
+```
+
+Install the required packages:
+
+```bash
 pip install -r requirements.txt
+```
+
+Run the interactive application:
+
+```bash
+python main.py
+```
 
 ## Training
 
@@ -149,6 +204,10 @@ This processes 1,000 images and reports total processing time, average inference
 This project demonstrates how the main components of a Convolutional Neural Network work internally, including forward propagation, convolution, nonlinear activation, pooling, classification, loss calculation, and gradient-based learning.
 
 It also demonstrates how NumPy vectorization can improve inference performance while preserving model accuracy.
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
 
 ## Author
 
