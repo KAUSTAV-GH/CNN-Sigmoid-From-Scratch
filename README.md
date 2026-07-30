@@ -159,8 +159,6 @@ CNN-Sigmoid-From-Scratch/
 - requirements.txt
 - README.md
 
-## Installation
-
 ## 🛠️ Installation
 
 Clone the repository:
