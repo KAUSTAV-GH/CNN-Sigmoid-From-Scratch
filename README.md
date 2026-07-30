@@ -14,21 +14,41 @@ This project demonstrates the complete CNN workflow for handwritten digit recogn
 
 ## 📸 Application Preview
 
-### Main Menu
+### 🏠 Main Menu
+
+The interactive command-line interface provides access to live prediction, model evaluation, benchmarking, CNN pipeline visualization, and project information.
 
 ![Main Menu](screenshots/main-menu.png)
 
-### Live Prediction
+---
 
-| Input Image | Prediction Output |
-|-------------|-------------------|
-| ![Prediction Image](screenshots/prediction-image.png) | ![Prediction Output](screenshots/prediction-output.png) |
+### 🎯 Live Prediction – Input Image
 
-### Model Accuracy
+Displays a handwritten digit selected from the dataset for inference.
+
+![Prediction Image](screenshots/prediction-image.png)
+
+---
+
+### 🤖 Live Prediction – Prediction Output
+
+Shows the predicted digit, confidence score, and the Top-3 predicted classes.
+
+![Prediction Output](screenshots/prediction-output.png)
+
+---
+
+### 📊 Model Accuracy
+
+Displays the final evaluation accuracy achieved by the trained CNN model.
 
 ![Model Accuracy](screenshots/accuracy.png)
 
-### Performance Benchmark
+---
+
+### ⚡ Performance Benchmark
+
+Measures inference speed, latency, and throughput of the trained model.
 
 ![Benchmark](screenshots/benchmark.png)
 
