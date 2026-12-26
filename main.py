@@ -16,7 +16,7 @@ def banner():
     print("=" * 65)
     print("Developer : Kaustav Ghosh Hazra")
     print("Model     : Advanced CNN (Sigmoid)")
-    print("Dataset   : MNIST")
+    print("Dataset   : sklearn Digits (8x8)")
     print("=" * 65)
 
 def load_project():
@@ -138,7 +138,7 @@ def pipeline():
     print("=" * 60)
 
     print("""
-           MNIST Images
+           Digits Imagess
                  │
                  ▼
         Image Normalization
